@@ -50,7 +50,7 @@ export function mergeNodeHttpHeaders(dest: IncomingHttpHeadersLike, source: Inco
 export function mergeNodeHttpHeaders(dest: OutgoingHttpHeadersLike, source: IncomingHttpHeadersLike | OutgoingHttpHeadersLike): OutgoingHttpHeadersLike;
 export function mergeNodeHttpHeaders(dest: IncomingHttpHeadersLike | OutgoingHttpHeadersLike, source: IncomingHttpHeadersLike | OutgoingHttpHeadersLike): IncomingHttpHeadersLike | OutgoingHttpHeadersLike {
   if (dest == null) {
-    return source == null ? {} : source;
+    return source ?? {};
   }
   if (source == null) {
     return dest;

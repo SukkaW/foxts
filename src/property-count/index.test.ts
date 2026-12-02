@@ -1,3 +1,4 @@
+/* eslint-disable sukka/no-object-create-non-null -- edge case quirk tests */
 import { keysLength, getOwnPropertyNamesLength, getOwnPropertySymbolsLength } from './index';
 import { noop } from '../noop';
 import { expect } from 'earl';
