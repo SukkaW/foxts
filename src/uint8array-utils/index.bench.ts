@@ -1,5 +1,6 @@
 import { randomBytes } from 'node:crypto';
 import { base64ToUint8Array, uint8ArrayToString, uint8ArrayToBase64 } from '.';
+import { Buffer } from 'node:buffer';
 
 const oneMb = 1024 * 1024;
 const largeBuffer = randomBytes(oneMb);
