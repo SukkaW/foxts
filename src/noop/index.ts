@@ -7,6 +7,8 @@ export const noop: Noop = /* @__NO_SIDE_EFFECTS__ */() => { /* noop */ };
 export const trueFn: Noop<true> = /* @__NO_SIDE_EFFECTS__ */() => true;
 export const falseFn: Noop<false> = /* @__NO_SIDE_EFFECTS__ */() => false;
 
+export const nullFn: Noop<null> = /* @__NO_SIDE_EFFECTS__ */() => null;
+
 // eslint-disable-next-line sukka/unicorn/error-message -- deliberately w/o error msg
 export const throwFn: Noop<never> = /* @__NO_SIDE_EFFECTS__ */() => { throw new Error(); };
 
